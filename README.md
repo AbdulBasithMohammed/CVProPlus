@@ -116,6 +116,7 @@ EMAIL_HOST_USER=<your_email>
 EMAIL_HOST_PASSWORD=<your_email_password>
 EMAIL_USE_TLS=True
 REACT_APP_GEMINI_API_KEY=<your-gemini-api-key>
+DJANGO_SECRET_KEY=<a_long_random_string>
 ```
 
 4. Install dependencies from the requirements.txt file:
@@ -145,6 +146,7 @@ cd frontend
 2. Create a `.env` file in the frontend directory with the following variables:
 ```bash
 REACT_APP_GEMINI_API_KEY=<your_gemini_api_key>
+REACT_APP_OPENCAGE_API_KEY=<your_opencage_api_key>
 ```
 
 3. Install dependencies:

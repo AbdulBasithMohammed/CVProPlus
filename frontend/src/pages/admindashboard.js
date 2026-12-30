@@ -14,7 +14,7 @@ const AdminDashboard = () => {
   const [peakHour, setPeakHour] = useState('');
   const [lowestHour, setLowestHour] = useState('');
   const [countryCounts, setCountryCounts] = useState([]);
-  const GEOCODE_API_KEY = "REMOVED_OPENCAGE_API_KEY";  // Use your OpenCage API key
+  const GEOCODE_API_KEY = process.env.REACT_APP_OPENCAGE_API_KEY;
   
   const navigate = useNavigate();
 
