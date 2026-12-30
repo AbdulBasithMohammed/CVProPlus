@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { buildTailorPrompt } from './PromptBuilder';
 
-const GEMINI_API_KEY = "REMOVED_GEMINI_API_KEY";
+const GEMINI_API_KEY = process.env.REACT_APP_GEMINI_API_KEY;
 
 const parseGeminiJSON = (responseText) => {
   try {
